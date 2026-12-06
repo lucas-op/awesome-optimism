@@ -223,6 +223,7 @@ Official resources for Optimism:
 - [Sonne Finance](https://sonne.finance/) - Decentralized lending protocol.
 - [Synthetix](https://synthetix.io/) - Derivatives liquidity protocol providing the backbone for derivatives trading in DeFi.
 - [Lyra](https://app.lyra.finance/) - Decentralized options protocol.
+- [0FEE](https://0feeswap.com/) - Non-custodial multi-chain swap interface with a 0% platform fee; supports OP Mainnet alongside BNB Chain, Ethereum, Base, Arbitrum and Polygon, routing through third-party routers and the LI.FI diamond.
 - [Odos](https://app.odos.xyz/) - DeFi Aggregator with multi-input and multi-output swaps.
 - [Aperture](https://app.aperture.finance/swap) - Concentrated liquidity DEX with native LP automation features.
 
