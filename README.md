@@ -174,6 +174,7 @@ Official resources for Optimism:
 - [Covalent](https://www.covalenthq.com/) - Blockchain data indexing.
 - [Foundry](https://github.com/foundry-rs/foundry) - Toolkit for Ethereum application development written in Rust.
 - [Hardhat](https://hardhat.org/) - A development environment and framework for building Ethereum smart contracts and dApps.
+- [Holosol](https://holosol.xyz/) - Pay-per-call OP Mainnet (`https://holosol.xyz/evm/optimism`) and Base (`https://holosol.xyz/evm/base`) JSON-RPC gateway over x402 v2 with no API keys.
 - [Tenderly](https://tenderly.co/) - All-in-one development platform.
 - [Wagmi](https://wagmi.sh/) - A collection of React hooks for Ethereum applications to build and fetch functionality from open-source functions.
 - [Remix](https://remix.ethereum.org) - A no-setup tool with a GUI for developing smart contracts.
