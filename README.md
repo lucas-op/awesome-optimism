@@ -232,6 +232,7 @@ Official resources for Optimism:
 - [Stargate](https://stargate.finance/transfer) - A Composable Omnichain Native Asset Bridge.
 - [Hop](https://hop.exchange/) - Scalable rollup-to-rollup general token bridge.
 - [Jumper](https://jumper.exchange/) - Multi-chain liquidity aggregator powered by LI.FI
+- [Bitpont](https://www.bitpont.com/bridge/networks/optimism/) - Compare bridge quotes for transfers to and from OP Mainnet before connecting a wallet.
 
  <h4>Insurance</h4>
 
